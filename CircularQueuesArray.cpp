@@ -77,3 +77,12 @@ private:
 
         int FRONT_position = FRONT;
         int REAR_position = REAR;
+
+         // cek apakah antrian kosong
+        if (FRONT_position == -1)
+        {
+            cout << "\nQueue is empty\n";
+            return;
+        }
+
+        cout << "\nElements in the queue are......\n";
